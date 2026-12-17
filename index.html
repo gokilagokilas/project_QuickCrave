@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>QuickCrave </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                Quick<span>Crave</span>
+            </a>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="restaurants.html">Restaurants</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html" id="authBtn">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="register.html">Register</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="cart.html" class="nav-link cart-link">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            Cart <span>0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section scroll-animation">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h6 class="food-title fw-bold">Your table, wherever you are</h6>
+                    <h1 class="food-heading">Good food is <br> always a good <br> idea</h1>
+                    <p class="color-p">Discover favourite local kitchens, order in a few taps, and enjoy <br> every bite while it is fresh.</p>
+                    <div>
+                        <a href="restaurants.html"><button class="btn btn-main">Order Now</button></a>
+                        <a href="#featuredSection"><button class="btn btn-sec ms-3" >Explore Restaurants</button></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="img/hero-image.jpg" class="img-fluid hero-image" alt="Delicious Pizza">
+                </div>
+            </div>
+        </div>
+    </section>
+        
+    <section class="category-section scroll-animation">
+    <div class="container">
+
+        <div class="category-heading">
+            <h6 class="fw-bolder category-title">CHOOSE YOUR CRAVING</h6>
+            <h2>What are you in the mood for?</h2>
+        </div>
+
+        <div class="category-section-main">
+
+            <div class="category-section-item">
+                <div class="category-icon">🍛</div>
+                <h5>Indian</h5>
+            </div>
+
+            <div class="category-section-item">
+                <div class="category-icon">🥡</div>
+                <h5>Chinese</h5>
+            </div>
+
+            <div class="category-section-item">
+                <div class="category-icon">🍕</div>
+                <h5>Italian</h5>
+            </div>
+
+            <div class="category-section-item">
+                <div class="category-icon">🍔</div>
+                <h5>Fast Food</h5>
+            </div>
+
+            <div class="category-section-item">
+                <div class="category-icon">🍰</div>
+                <h5>Desserts</h5>
+            </div>
+
+            <div class="category-section-item">
+                <div class="category-icon">🥗</div>
+                <h5>Healthy</h5>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <section class="featured-section py-5 scroll-animation" id="featuredSection">
+        <div class="container">
+            <div class="row align-items-end mb-4">
+                <div class="col-lg-8">
+                    <h6 class="featured-title">Handpicked for you</h6>
+                    <h1 class="featured-heading">Featured restaurants</h1>
+                    <p class="featured-description">
+                        Reliable favourites and new discoveries, all ready when you are.
+                    </p>
+                </div>
+
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                    <a href="restaurant.html" class="btn btn-all">
+                        See all restaurants
+                    </a>
+                </div>
+            </div>
+            <div class="row g-4" id="featuredSectionContainer">
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="popular-section py-5 scroll-animation">
+        <div class="container">
+            <div class="row align-items-end mb-4">
+                <div class="col-lg-8">
+                    <h6 class="popular-title">Made to be enjoyed</h6>
+                    <h1 class="popular-heading">Popular dishes</h1>
+                    <p class="popular-description">
+                        From comfort classics to fresh new flavours.
+                    </p>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                    <a href="menu.html" class="btn btn-browse">
+                        Browse the menu
+                    </a>
+                </div>
+            </div>
+            <div class="row g-4" id="popularDishesContainer">
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="promise-section py-5 scroll-animation">
+        <div class="container">
+            <h6 class="promise-title">The Quick Crave Promise</h6>
+            <h1 class="promise-heading">
+                Made for better meal moments.
+            </h1>
+            <div class="row g-4 mt-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="promise-item">
+                        <div class="promise-icon">⚡</div>
+                        <h3>Fast delivery</h3>
+                        <p>Hot meals get to you with care and speed.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="promise-item">
+                        <div class="promise-icon">🌿</div>
+                        <h3>Fresh food</h3>
+                        <p>We work with kitchens that take ingredients seriously.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="promise-item">
+                        <div class="promise-icon">🔒</div>
+                        <h3>Secure checkout</h3>
+                        <p>Your order details stay protected from cart to door.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="promise-item">
+                        <div class="promise-icon">✦</div>
+                        <h3>Wide selection</h3>
+                        <p>There is always something delicious to discover.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="review-section py-5 scroll-animation">
+        <div class="container">
+            <h6 class="review-title">Kind words</h6>
+            <h1 class="review-heading">
+                What our customers say
+            </h1>
+            <div class="row gap-5 mt-4 justify-content-center">
+                <div class="col-md-6 col-lg-3 review-section-item">
+                    <div class="review-card h-100">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">
+                        “The butter chicken was rich without being too heavy, and it arrived piping
+                        hot.”</p>
+                        <p class="review-author">
+                            <strong>Aarav Mehta</strong>
+                            <span> · Verified order</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 review-section-item">
+                    <div class="review-card h-100">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">
+                            “Fresh, colourful, and filling. The lemon-tahini dressing is excellent.”
+                        </p>
+                        <p class="review-author">
+                            <strong>Nisha Rao</strong>
+                            <span> · Verified order</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 review-section-item">
+                    <div class="review-card h-100">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">
+                            “Lovely crust and bright tomato flavour.A little more basil would be perfect.”
+                        </p>
+                        <p class="review-author">
+                            <strong>Kabir Shah</strong>
+                            <span> · Verified order</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section py-5 scroll-animation">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-10">
+                    <h6 class="cta-title">
+                        Dinner plans, sorted
+                    </h6>
+                    <h1 class="cta-heading">
+                        Your next favourite meal is a few taps away.
+                    </h1>
+                    <p class="cta-description">
+                        Browse local gems and make tonight delicious.
+                    </p>
+                </div>
+                <div class="col-lg-2 text-lg-end mt-3 mt-lg-0">
+                    <a href="restaurants.html" class="btn btn-explore">
+                        Start exploring
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section py-5 scroll-animation">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <h1 class="footer-logo">
+                        Quick<span>Crave</span>
+                    </h1>
+                    <p class="footer-description">
+                        Good food, thoughtfully delivered to your door.
+                    </p>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h3 class="footer-heading">Quick links</h3>
+                    <ul class="footer-links">
+                        <li><a href="restaurants.html">Restaurants</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About us</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h3 class="footer-heading">Contact</h3>
+                    <ul class="footer-links">
+                        <li>
+                            <a href="mailto:hello@quickcrave.example">
+                                hello@quickcrave.example
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:+918000123456">
+                                +91 8000 123 456
+                            </a>
+                        </li>
+                        <li>
+                            Mon-Sun, 10am-11pm
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-12 mt-4">
+                    <h3 class="footer-heading">Follow along</h3>
+                        <ul class="footer-links">
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom mt-4 pt-4">
+                <p>
+                    © 2026 QuickCrave. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
